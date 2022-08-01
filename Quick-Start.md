@@ -3,7 +3,7 @@ This is a quick guide to install zeroProbe to your machine.
 ## Installing runtime
 To begin using zeroProbe, you need to install one necessary component.
 zeroProbe uses .NET 6 framework because it's written in C#.
-To run .NET 6 applications you need to install .NET runtime.
+To run .NET 6 applications, you need to install .NET runtime.
 You can do it with package manager.
 Usually, runtime package named like `dotnet-runtime`.
 
@@ -16,7 +16,7 @@ Usually, runtime package named like `dotnet-runtime`.
 > you may need to install runtime from AUR.
 > It might named like `dotnet-runtime-6.0` or `dotnet-runtime-6.0-bin`.
 
-At this moment, zeroProbe havent official support on **Windows** and **macOS**. 
+At this moment, zeroProbe haven't official support on **Windows** and **macOS**. 
 If you build from source on Windows, it might work not correctly.
 So, we tell you when we make zeroProbe able to run on Windows.
 
@@ -44,9 +44,9 @@ Go to GitHub repository releases and download the latest version of zeroProbe.
 
 > We use GitHub for releases because GitLab has limitation for uploaded files.
 
-After download and extracting content of archive, you may want run it from anywhere with terminal.
+After download and extracting content of the archive, you may want to run it from anywhere with terminal.
 Well, you can move one of binary folders, `/bin` or `/usr/bin`.
 
 ## Final
-That's a very, very simple guide how to install zeroProbe on you machine. 
-If this guide was too hard to you... why?
+That's a very, very simple guide how to install zeroProbe on your machine. 
+If this guide was too hard for you... why?
