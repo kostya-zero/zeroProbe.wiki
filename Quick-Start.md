@@ -1,4 +1,3 @@
-# Quick start 
 To begin using zeroProbe, you need to install one necessary component.
 zeroProbe uses .NET 6 framework because it's written in C#.
 To run .NET 6 applications, you need to install .NET runtime.
