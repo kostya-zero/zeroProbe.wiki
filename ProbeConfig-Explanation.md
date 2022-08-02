@@ -26,18 +26,18 @@ Currently, zeroProbe interpreter doesn't support it.
 zeroProbe's built-in internal commands:
 
 - **&project** - assign name for project.
-- **&checkfor** - creates list of components that  must be checked before running.
+- **&check_for** - creates list of components that  must be checked before running.
 - **&shell** - sets shell commands that will be executed before stages. Can be called many times.
 - **&stage** - base function. Tells zeroProbe list of possible stages. In the future, you can't edit this list.
-- **&iferror** - execute command if error occur while trying to run current configuration.
+- **&if_error** - execute command if error occur while trying to run current configuration.
 
 Small example of it usage to build C++ applications:
 ```
 &project: Build File Lister
-&checkfor: g++ gcc
+&check_for: g++ gcc
 &shell: echo "Starting build..."
 &stages: build, test
-&iferror: rm -rf file_lister
+&if_error: rm -rf file_lister
 
 !build: g++ main.cpp src/io.cpp src/io.h src/fs.cpp src/fs.h -o file_lister
 !test: ./file_lister
