@@ -10,7 +10,7 @@ Internal interpreter in zeroProbe read's these configurations.
 Lines have command and arguments divided by double dots operator (`:`).
 ProbeConfig has 2 types of commands:
 - **empty start** - commands that's interact with zeroProbe internal run configuration. It's named **internal commands**.
-- **!** - edit properties of stage defined by **&stages** command. Learn more in **Stages** section.
+- **!** - edit properties of stage defined by **stages** command. Learn more in **Stages** section.
 
 If visualize it, that looks like this:
 ```
@@ -25,8 +25,8 @@ Currently, zeroProbe interpreter doesn't support it.
 
 zeroProbe's built-in internal commands:
 
-- **project** - assign name for project. By default it sets to **"unnamed"**.
-- **check_for** - creates list of components that  must be checked before running.
+- **project** - assign name for project. By default, it sets to **"unnamed"**.
+- **check_for** - creates list of components that must be checked before running.
 - **shell** - assign shell for commands execution.
 - **arch** - required arch of system.
 - **stages** - base function. Tells zeroProbe list of possible stages. In the future, you can't edit this list.
@@ -43,9 +43,9 @@ stages: build test
 ```
 
 ## Stages
-When you start zeroProbe, they trying to fetch **stages**.
+When you start zeroProbe, they are trying to fetch **stages**.
 Stages needed to provide information what to run and options to run.
-To initialize it you need to call `&stages` and then enter every stages name with spaces.
+To initialize it, you need to call `stages` and then enter every stage's name with spaces.
 Example:
 ```
 /* Initialization of one stage */
@@ -56,13 +56,13 @@ stages: one more stage
 ```
 
 Every stage in your configuration has **properties**.
-To edit stages properties you must use **assign operator** (`!`).
+To edit stages properties, you must use **assign operator** (`!`).
 In previous versions of **zeroProbe** (< 2.0) assign operator used only to assign command to stage.
-Now, to assign command you must set it to stage propertie.
+Now, to assign command, you must set it to stage propertie.
 
 Stage has 3 properties: `add_command`, `on_error` and `ignore_errors`.
-First need to add commands to execute.
-Second its a command that's will be executed if error occur. And last one is a checkbox, ignore errors or not.
+First, need to add commands to execute.
+Second, it's a command that will be executed if error occur. And last one is a checkbox, ignore errors or not.
 Example:
 ```
 project: test
