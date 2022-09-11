@@ -58,7 +58,7 @@ stages: one more stage
 Every stage in your configuration has **properties**.
 To edit stages properties, you must use **assign operator** (`!`).
 In previous versions of **zeroProbe** (< 2.0) assign operator used only to assign command to stage.
-Now, to assign command, you must set it to stage propertie.
+Now, to assign command, you must set it to stage property.
 
 Stage has 3 properties: `add_command`, `on_error` and `ignore_errors`.
 First, need to add commands to execute.
